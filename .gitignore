@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/data/
+demo.mp4
+demo_frames/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+*.log
+.DS_Store
