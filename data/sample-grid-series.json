@@ -1,0 +1,573 @@
+{
+  "schema": "grid.seriesState.v1",
+  "sourceNote": "GRID Series State schema representation built from public 2026 LCS Lock-In match data (ChainCC CC BY 4.0): Cloud9 vs Team Liquid (2026-01-24).",
+  "data": {
+    "seriesState": {
+      "id": "grid-demo-c9-tl-2026-01-24",
+      "title": {
+        "nameShortened": "lol"
+      },
+      "format": "best-of-3",
+      "started": true,
+      "finished": true,
+      "teams": [
+        {
+          "id": "c9",
+          "name": "Cloud9",
+          "won": true,
+          "score": 2
+        },
+        {
+          "id": "tl",
+          "name": "Team Liquid",
+          "won": false,
+          "score": 0
+        }
+      ],
+      "games": [
+        {
+          "id": "LOLTMNT01_325708",
+          "sequenceNumber": 1,
+          "finished": true,
+          "durationSeconds": 2158,
+          "patch": "16.02",
+          "teams": [
+            {
+              "id": "oe:team:8eb884e168f28402ce685bedebb5250",
+              "name": "Team Liquid",
+              "side": "blue",
+              "won": false,
+              "kills": 7,
+              "deaths": 13,
+              "towersDestroyed": 4,
+              "dragons": 3,
+              "barons": 0,
+              "voidGrubs": 0,
+              "draftActions": [
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Ziggs"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Jayce"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Varus"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Yunara"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Alistar"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Orianna"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Corki"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Sion"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Xin Zhao"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Nami"
+                }
+              ],
+              "players": [
+                {
+                  "id": "player-yeon",
+                  "name": "Yeon",
+                  "role": "bot",
+                  "character": {
+                    "name": "Corki"
+                  },
+                  "kills": 0,
+                  "deaths": 1,
+                  "killAssistsGiven": 2,
+                  "netWorth": 14485,
+                  "visionScore": 46
+                },
+                {
+                  "id": "player-josedeodo",
+                  "name": "Josedeodo",
+                  "role": "jng",
+                  "character": {
+                    "name": "Xin Zhao"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 3,
+                  "netWorth": 13254,
+                  "visionScore": 66
+                },
+                {
+                  "id": "player-quid",
+                  "name": "Quid",
+                  "role": "mid",
+                  "character": {
+                    "name": "Orianna"
+                  },
+                  "kills": 2,
+                  "deaths": 4,
+                  "killAssistsGiven": 5,
+                  "netWorth": 13910,
+                  "visionScore": 68
+                },
+                {
+                  "id": "player-corejj",
+                  "name": "CoreJJ",
+                  "role": "sup",
+                  "character": {
+                    "name": "Nami"
+                  },
+                  "kills": 1,
+                  "deaths": 1,
+                  "killAssistsGiven": 2,
+                  "netWorth": 8688,
+                  "visionScore": 158
+                },
+                {
+                  "id": "player-morgan",
+                  "name": "Morgan",
+                  "role": "top",
+                  "character": {
+                    "name": "Sion"
+                  },
+                  "kills": 1,
+                  "deaths": 5,
+                  "killAssistsGiven": 1,
+                  "netWorth": 12494,
+                  "visionScore": 30
+                }
+              ]
+            },
+            {
+              "id": "oe:team:fc8e90107dabb9a35c490b0d86adea0",
+              "name": "Cloud9",
+              "side": "red",
+              "won": true,
+              "kills": 13,
+              "deaths": 7,
+              "towersDestroyed": 8,
+              "dragons": 2,
+              "barons": 1,
+              "voidGrubs": 3,
+              "draftActions": [
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Malphite"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Akali"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Rumble"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Nocturne"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Nautilus"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Azir"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Nidalee"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Renekton"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Sivir"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Bard"
+                }
+              ],
+              "players": [
+                {
+                  "id": "player-zven",
+                  "name": "Zven",
+                  "role": "bot",
+                  "character": {
+                    "name": "Sivir"
+                  },
+                  "kills": 3,
+                  "deaths": 1,
+                  "killAssistsGiven": 6,
+                  "netWorth": 17519,
+                  "visionScore": 30
+                },
+                {
+                  "id": "player-blaber",
+                  "name": "Blaber",
+                  "role": "jng",
+                  "character": {
+                    "name": "Nidalee"
+                  },
+                  "kills": 1,
+                  "deaths": 2,
+                  "killAssistsGiven": 9,
+                  "netWorth": 14319,
+                  "visionScore": 70
+                },
+                {
+                  "id": "player-apa",
+                  "name": "APA",
+                  "role": "mid",
+                  "character": {
+                    "name": "Azir"
+                  },
+                  "kills": 4,
+                  "deaths": 2,
+                  "killAssistsGiven": 7,
+                  "netWorth": 14795,
+                  "visionScore": 67
+                },
+                {
+                  "id": "player-vulcan",
+                  "name": "Vulcan",
+                  "role": "sup",
+                  "character": {
+                    "name": "Bard"
+                  },
+                  "kills": 1,
+                  "deaths": 0,
+                  "killAssistsGiven": 11,
+                  "netWorth": 9624,
+                  "visionScore": 159
+                },
+                {
+                  "id": "player-thanatos",
+                  "name": "Thanatos",
+                  "role": "top",
+                  "character": {
+                    "name": "Renekton"
+                  },
+                  "kills": 4,
+                  "deaths": 2,
+                  "killAssistsGiven": 3,
+                  "netWorth": 14162,
+                  "visionScore": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LOLTMNT01_325721",
+          "sequenceNumber": 2,
+          "finished": true,
+          "durationSeconds": 1828,
+          "patch": "16.02",
+          "teams": [
+            {
+              "id": "oe:team:fc8e90107dabb9a35c490b0d86adea0",
+              "name": "Cloud9",
+              "side": "blue",
+              "won": true,
+              "kills": 19,
+              "deaths": 4,
+              "towersDestroyed": 10,
+              "dragons": 4,
+              "barons": 1,
+              "voidGrubs": 3,
+              "draftActions": [
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Ryze"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Jayce"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Akali"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Sylas"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Cloud9",
+                  "champion": "Ahri"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Varus"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Jarvan IV"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Aurora"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Taliyah"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Cloud9",
+                  "champion": "Rakan"
+                }
+              ],
+              "players": [
+                {
+                  "id": "player-zven",
+                  "name": "Zven",
+                  "role": "bot",
+                  "character": {
+                    "name": "Varus"
+                  },
+                  "kills": 3,
+                  "deaths": 1,
+                  "killAssistsGiven": 11,
+                  "netWorth": 14213,
+                  "visionScore": 27
+                },
+                {
+                  "id": "player-blaber",
+                  "name": "Blaber",
+                  "role": "jng",
+                  "character": {
+                    "name": "Jarvan IV"
+                  },
+                  "kills": 6,
+                  "deaths": 1,
+                  "killAssistsGiven": 11,
+                  "netWorth": 14170,
+                  "visionScore": 49
+                },
+                {
+                  "id": "player-apa",
+                  "name": "APA",
+                  "role": "mid",
+                  "character": {
+                    "name": "Taliyah"
+                  },
+                  "kills": 7,
+                  "deaths": 2,
+                  "killAssistsGiven": 11,
+                  "netWorth": 13943,
+                  "visionScore": 53
+                },
+                {
+                  "id": "player-vulcan",
+                  "name": "Vulcan",
+                  "role": "sup",
+                  "character": {
+                    "name": "Rakan"
+                  },
+                  "kills": 0,
+                  "deaths": 0,
+                  "killAssistsGiven": 14,
+                  "netWorth": 9030,
+                  "visionScore": 121
+                },
+                {
+                  "id": "player-thanatos",
+                  "name": "Thanatos",
+                  "role": "top",
+                  "character": {
+                    "name": "Aurora"
+                  },
+                  "kills": 3,
+                  "deaths": 0,
+                  "killAssistsGiven": 6,
+                  "netWorth": 12239,
+                  "visionScore": 47
+                }
+              ]
+            },
+            {
+              "id": "oe:team:8eb884e168f28402ce685bedebb5250",
+              "name": "Team Liquid",
+              "side": "red",
+              "won": false,
+              "kills": 4,
+              "deaths": 19,
+              "towersDestroyed": 2,
+              "dragons": 1,
+              "barons": 0,
+              "voidGrubs": 0,
+              "draftActions": [
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Ziggs"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Malphite"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Ambessa"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Karma"
+                },
+                {
+                  "type": "ban",
+                  "drafter": "Team Liquid",
+                  "champion": "Cassiopeia"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Rumble"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Jhin"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Vi"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Yone"
+                },
+                {
+                  "type": "pick",
+                  "drafter": "Team Liquid",
+                  "champion": "Tahm Kench"
+                }
+              ],
+              "players": [
+                {
+                  "id": "player-yeon",
+                  "name": "Yeon",
+                  "role": "bot",
+                  "character": {
+                    "name": "Jhin"
+                  },
+                  "kills": 0,
+                  "deaths": 3,
+                  "killAssistsGiven": 1,
+                  "netWorth": 10103,
+                  "visionScore": 25
+                },
+                {
+                  "id": "player-josedeodo",
+                  "name": "Josedeodo",
+                  "role": "jng",
+                  "character": {
+                    "name": "Vi"
+                  },
+                  "kills": 1,
+                  "deaths": 5,
+                  "killAssistsGiven": 2,
+                  "netWorth": 10253,
+                  "visionScore": 43
+                },
+                {
+                  "id": "player-quid",
+                  "name": "Quid",
+                  "role": "mid",
+                  "character": {
+                    "name": "Yone"
+                  },
+                  "kills": 3,
+                  "deaths": 4,
+                  "killAssistsGiven": 1,
+                  "netWorth": 12262,
+                  "visionScore": 41
+                },
+                {
+                  "id": "player-corejj",
+                  "name": "CoreJJ",
+                  "role": "sup",
+                  "character": {
+                    "name": "Tahm Kench"
+                  },
+                  "kills": 0,
+                  "deaths": 4,
+                  "killAssistsGiven": 2,
+                  "netWorth": 7062,
+                  "visionScore": 119
+                },
+                {
+                  "id": "player-morgan",
+                  "name": "Morgan",
+                  "role": "top",
+                  "character": {
+                    "name": "Rumble"
+                  },
+                  "kills": 0,
+                  "deaths": 3,
+                  "killAssistsGiven": 2,
+                  "netWorth": 9740,
+                  "visionScore": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
